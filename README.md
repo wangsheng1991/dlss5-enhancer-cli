@@ -134,5 +134,7 @@ MIT for the code. NVIDIA, GeForce, DLSS and RTX are trademarks of NVIDIA Corpora
 
 - [dlss5-visual-enhancer](https://github.com/wangsheng1991/dlss5-visual-enhancer) — Reproduce one documented enhancement example locally: input, output, hashes, compare page.
 - [dlss5-compatibility-data](https://github.com/wangsheng1991/dlss5-compatibility-data) — Source-attributed, machine-readable DLSS 5 GPU compatibility data.
+- [DLSS 5 Visual Online](https://www.dlss5.app/en/visual-enhancer) — Interactive browser visual enhancer & style-conversion comparisons.
+- [DLSS 5 Open-Source Windows Hub](https://www.dlss5.app/en/open-source) — Curated directory of open-source DLSS 5 tools, standalone inference projects and Windows releases.
 - [dlss-5-studio](https://github.com/wangsheng1991/dlss-5-studio) — The Windows RTX desktop app behind dlss5nvidia.com — requirements, release notes, issues.
 - [DLSS5NVIDIA](https://www.dlss5nvidia.com/) — the site these projects belong to
